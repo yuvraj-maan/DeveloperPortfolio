@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-Personal developer capstone repository by **Yuvraj Maan** (B.Tech CSE — AI & ML, K.R. Mangalam University, Batch 2026–2030).
+Personal developer capstone repository by **Yuvraj Maan** (Roll No: `2601730428`, Section `H`, B.Tech CSE — AI & ML, K.R. Mangalam University, Batch 2026–2030).
 
 ## Repository Structure
 
