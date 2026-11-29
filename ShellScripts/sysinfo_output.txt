@@ -1,0 +1,13 @@
+==========================================
+Name: Yuvraj Maan | Roll No: 2601730428 | Date: Sun Nov 29 20:11:12 IST 2026
+==========================================
+CPU Model: Apple M5
+CPU Cores: 10
+Memory: Total=16 GB (16384 MB) | Used=10258 MB | Free/Avail=6126 MB
+Top 3 Processes by CPU Usage:
+COMM              %CPU
+/System/Library/  30.8
+/System/Library/  11.1
+/usr/libexec/tru   6.4
+==========================================
+Report generated successfully.
