@@ -1,0 +1,109 @@
+=== ls -la ~ ===
+total 447984
+drwxr-x---+ 49 yuvrajmaan  staff       1568 29 Nov 19:32 .
+drwxr-xr-x   5 root        admin        160 21 Aug 19:09 ..
+drwxr-xr-x@ 11 yuvrajmaan  staff        352  6 Sep 17:34 .arduinoIDE
+-rw-------   1 yuvrajmaan  staff        743  1 Nov 18:09 .bash_history
+drwxr-xr-x@  5 yuvrajmaan  staff        160  8 Sep 23:37 .cache
+-r--------   1 yuvrajmaan  staff          7 21 Aug 19:09 .CFUserTextEncoding
+drwxr-xr-x@ 15 yuvrajmaan  staff        480 19 Nov 01:00 .claude
+-rw-------@  1 yuvrajmaan  staff       1682 18 Nov 21:45 .claude.json
+-rw-------@  1 yuvrajmaan  staff       1213 18 Nov 21:42 .claude.json.backup
+drwxr-xr-x@  6 yuvrajmaan  staff        192 18 Nov 03:11 .config
+drwx------@  8 yuvrajmaan  staff        256 16 Nov 10:16 .copilot
+-rw-r--r--@  1 yuvrajmaan  staff      24580 25 Nov 22:16 .DS_Store
+-rw-r--r--   1 yuvrajmaan  staff        110 11 Nov 19:55 .gitconfig
+-rw-r--r--   1 yuvrajmaan  staff         24 11 Nov 19:54 .gitignore
+drwxr-xr-x   4 yuvrajmaan  staff        128 23 Sep 14:54 .idlerc
+-rw-------   1 yuvrajmaan  staff         20 25 Nov 21:23 .lesshst
+drwxr-xr-x@  5 yuvrajmaan  staff        160  6 Sep 16:19 .local
+drwxr-xr-x@  7 yuvrajmaan  staff        224 19 Nov 00:47 .npm
+-rw-r--r--@  1 yuvrajmaan  staff         26 22 Aug 19:55 .profile
+drwx------+  2 yuvrajmaan  staff         64 26 Nov 23:07 .Trash
+drwxr-xr-x@  7 yuvrajmaan  staff        224  6 Sep 16:19 .vscode
+drwxr-xr-x@  3 yuvrajmaan  staff         96 22 Aug 19:37 .vscode-shared
+-rw-r--r--   1 yuvrajmaan  staff        208 31 Aug 18:52 .zprofile
+-rw-------   1 yuvrajmaan  staff      92321 26 Nov 01:34 .zsh_history
+drwx------  20 yuvrajmaan  staff        640 29 Nov 19:32 .zsh_sessions
+-rw-r--r--@  1 yuvrajmaan  staff         75 21 Oct 19:56 .zshrc
+drwxr-xr-x@  3 yuvrajmaan  staff         96 24 Nov 02:05 Applications
+-rw-r--r--   1 yuvrajmaan  staff  229131945  4 Oct 22:39 Ashke (Music Video) Karan Aujla  ｜ Mxrci  ｜ Aujla Szn 1 [Pd1yGW_g2T8].mp4
+-rw-r--r--   1 yuvrajmaan  staff         68 11 Nov 19:54 CHANGELOG.md
+drwxr-xr-x   7 yuvrajmaan  staff        224 24 Nov 20:18 cse103_lab
+drwx------+  9 yuvrajmaan  staff        288 29 Nov 19:36 Desktop
+drwxr-xr-x   7 yuvrajmaan  staff        224 26 Nov 01:24 developer-portfolio
+drwxr-xr-x   9 yuvrajmaan  staff        288 29 Nov 19:33 DeveloperPortfolio
+drwx------+ 16 yuvrajmaan  staff        512 25 Nov 23:09 Documents
+drwx------@ 23 yuvrajmaan  staff        736 26 Nov 01:31 Downloads
+drwx------@ 89 yuvrajmaan  staff       2848 23 Oct 23:59 Library
+-rw-r--r--   1 yuvrajmaan  staff         70 11 Nov 19:54 main.py
+-rw-r--r--   1 yuvrajmaan  staff        599 11 Nov 19:54 MARKDOWN_GUIDE.md
+drwx------   6 yuvrajmaan  staff        192 25 Aug 21:42 Movies
+drwx------+  5 yuvrajmaan  staff        160 25 Aug 21:42 Music
+drwx------+  6 yuvrajmaan  staff        192 25 Aug 21:42 Pictures
+drwxr-xr-x@  3 yuvrajmaan  staff         96 11 Nov 19:29 Postman
+-rwxr-xr-x   1 yuvrajmaan  staff      33432  1 Oct 19:25 program
+-rw-r--r--   1 yuvrajmaan  staff         73  1 Oct 19:38 program.c
+-rw-r--r--   1 yuvrajmaan  staff         19  1 Oct 19:39 program.py
+drwxr-xr-x+  4 yuvrajmaan  staff        128 21 Aug 19:09 Public
+-rw-r--r--   1 yuvrajmaan  staff       1426 11 Nov 19:54 README.md
+drwxr-xr-x  27 yuvrajmaan  staff        864 24 Nov 20:18 TencentDB-Agent-Memory
+-rw-r--r--   1 yuvrajmaan  staff       5645 11 Nov 19:46 users.json
+=== ps aux | head -10 ===
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+yuvrajmaan         478  33.2  1.3 435480512 211056   ??  S    Thu11PM   1:17.98 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+yuvrajmaan         665   6.1  0.1 435367296  22560   ??  S    Thu11PM   0:04.72 /System/Library/Frameworks/Contacts.framework/Support/postersyncd
+yuvrajmaan        2509   5.0  0.2 435447120  28736   ??  S     7:50PM   0:00.33 /System/Library/Frameworks/AddressBook.framework/Versions/A/Helpers/AddressBookSourceSync.app/Contents/MacOS/AddressBookSourceSync
+yuvrajmaan        1695   4.9  0.1 435366960  20800   ??  S    Sat02AM   0:02.75 /System/Library/PrivateFrameworks/ContactsDonation.framework/Versions/A/Support/contactsdonationagent
+_windowserver      168   4.8  0.9 437731808 154368   ??  Ss   Thu11PM  11:51.55 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+yuvrajmaan         460   4.8  0.2 435334720  28432   ??  S    Thu11PM   0:04.07 /usr/libexec/studentd
+yuvrajmaan         417   4.8  0.2 435374208  32496   ??  S    Thu11PM   0:05.79 /usr/libexec/knowledge-agent
+yuvrajmaan         456   4.6  0.3 435360784  46816   ??  S    Thu11PM   0:05.96 /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+yuvrajmaan         502   4.0  0.1 435367968  20448   ??  S    Thu11PM   0:04.72 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+=== df -h ===
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   381Gi     3%    459k  4.0G    0%   /
+devfs            198Ki   198Ki     0Bi   100%     686     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   381Gi     1%       0  4.0G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.9Gi   381Gi     3%     880  4.0G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   2.5Mi   381Gi     1%      36  4.0G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      51  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.7Mi   528Mi     2%     898  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    56Gi   381Gi    13%    547k  4.0G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+=== vm_stat ===
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    10164.
+Pages active:                                 366297.
+Pages inactive:                               366431.
+Pages speculative:                               443.
+Pages throttled:                                   0.
+Pages wired down:                             159509.
+Pages purgeable:                               82972.
+"Translation faults":                       19229536.
+Pages copy-on-write:                          408651.
+Pages zero filled:                          20901798.
+Pages reactivated:                           1058498.
+Pages purged:                                 417317.
+File-backed pages:                            268003.
+Anonymous pages:                              465168.
+Pages stored in compressor:                   290044.
+Pages occupied by compressor:                 103846.
+Decompressions:                               323224.
+Compressions:                                 876480.
+Pageins:                                     1069257.
+Pageouts:                                      13591.
+Swapins:                                           0.
+Swapouts:                                          0.
+Pages tagged:                                 105189.
+Pages tagged resident:                         83672.
+Pages tagged compressed:                       21517.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 5553.
+Pages tag-storage free:                          193.
+Pages tag-storage non-tag pageable:            26943.
+Pages tag-storage non-tag wired:                  79.
+Bytes of compressed tags:                    3121536.
+Tagged compressions:                           50707.
+Tagged decompressions:                         24974.
